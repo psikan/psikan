@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "psikan",
+  "version": "0.1.0",
+  "description": "Israeli case law for AI agents: the Psikan MCP server (search rulings by a legal proposition, read them with the court's paragraph numbers, verify quotes) and the psikan-legal-research skill.",
+  "author": { "name": "Psikan", "url": "https://psikan.com" },
+  "homepage": "https://psikan.com/developers",
+  "repository": "https://github.com/psikan/psikan",
+  "license": "MIT",
+  "keywords": ["israeli case law", "legal research", "mcp", "court rulings", "hebrew"]
+}

@@ -7,7 +7,9 @@ This repository holds:
 - **`psikan` on npm**: a typed JavaScript/TypeScript client and a command-line tool for the [Psikan REST API](https://psikan.com/developers/api). No runtime dependencies.
 - **[`skills/psikan-legal-research`](skills/psikan-legal-research/SKILL.md)**: an agent skill for finding and verifying Israeli case law with the Psikan MCP server.
 
-Docs: [psikan.com/developers](https://psikan.com/developers) · API reference: [OpenAPI](https://psikan.com/openapi.json) · MCP server: `https://psikan.com/v1/mcp`
+Docs: [Psikan API reference](https://psikan.com/developers/api) · [Psikan MCP server](https://psikan.com/developers/mcp) (`https://psikan.com/v1/mcp`) · [OpenAPI](https://psikan.com/openapi.json) · [Developers](https://psikan.com/developers)
+
+Agent plugin: [`plugin.json`](plugin.json) and [`mcp.json`](mcp.json) ([Agent Plugins 1.0](https://agent-plugins.org/specification)) bundle the MCP server and the skill in [`skills/`](skills).
 
 ## Try it in ten seconds (no key, no account)
 
